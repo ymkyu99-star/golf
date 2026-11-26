@@ -1,0 +1,1 @@
+{"name":"office-golf-club","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"node local.mjs","build":"node build.mjs","test":"node --test test.mjs"},"engines":{"node":">=22.13"}}
